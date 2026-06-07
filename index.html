@@ -1,0 +1,129 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>360订票浏览器 - 春运抢票·快人一步 | 360订票浏览器官方下载</title>
+<meta name="description" content="360订票浏览器，360品牌出品的专业抢票浏览器。智能识别验证码、自动提交订单、多车次同时监控。下载360订票浏览器，回家过年快人一步。">
+<meta name="keywords" content="360订票浏览器,360抢票,订票浏览器,春运抢票,火车票抢票,360下载">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif;background:#f5f8f5;color:#1a2e1a;line-height:1.8}
+.container{max-width:1100px;margin:0 auto;padding:0 28px}
+header{padding:14px 0;background:#fff;box-shadow:0 1px 6px rgba(0,0,0,.05);position:sticky;top:0;z-index:100}
+header .container{display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:20px;font-weight:800;color:#20b858;display:flex;align-items:center;gap:8px}
+.logo .ticket{width:34px;height:34px;background:linear-gradient(135deg,#20b858,#18a048);border-radius:8px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:16px}
+.hero{padding:80px 0 60px;text-align:center;position:relative;overflow:hidden;background:linear-gradient(160deg,#e8f8ee,#f0faf3,#f5f8f5)}
+.hero::before{content:'';position:absolute;width:400px;height:400px;background:radial-gradient(circle,rgba(32,184,88,.04),transparent 70%);top:-50px;right:-100px}
+.hero .season{display:inline-flex;align-items:center;gap:6px;background:#d4f5e0;color:#20b858;padding:8px 20px;font-size:14px;font-weight:600;margin-bottom:24px}
+.hero h1{font-size:clamp(32px,5vw,52px);font-weight:900;margin-bottom:16px;position:relative;z-index:1}
+.hero h1 .green{color:#20b858}
+.hero p{font-size:17px;color:#4a6b4a;max-width:540px;margin:0 auto 40px;position:relative;z-index:1}
+.ticket-demo{max-width:600px;margin:0 auto;background:#fff;border-radius:16px;padding:28px;box-shadow:0 4px 20px rgba(0,0,0,.04);display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:12px;align-items:end;position:relative;z-index:1}
+.ticket-demo .field{text-align:left}
+.ticket-demo .field label{font-size:12px;color:#8b9b8b;display:block;margin-bottom:4px}
+.ticket-demo .field input,select{padding:10px 14px;border:1px solid #dce8dc;border-radius:8px;font-size:14px;width:100%;outline:none}
+.ticket-demo .field input:focus{border-color:#20b858}
+.ticket-demo .swap-btn{width:36px;height:36px;border-radius:50%;border:1px solid #dce8dc;background:#fff;cursor:pointer;font-size:14px;margin-bottom:2px}
+.ticket-demo .grab-btn{background:#20b858;color:#fff;border:none;padding:10px 20px;border-radius:8px;font-size:14px;font-weight:700;cursor:pointer;white-space:nowrap}
+.speed-section{padding:80px 0;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.speed-card{background:#fff;border:1px solid #dce8dc;border-radius:16px;padding:36px 28px;text-align:center;transition:all .3s}
+.speed-card:hover{transform:translateY(-4px);box-shadow:0 12px 32px rgba(0,0,0,.06);border-color:#20b858}
+.speed-card .s-icon{font-size:44px;margin-bottom:16px}
+.speed-card h3{font-size:18px;margin-bottom:8px;color:#1a2e1a}
+.speed-card p{font-size:14px;color:#4a6b4a;line-height:1.8}
+.speed-card .tag{display:inline-block;background:#d4f5e0;color:#20b858;padding:4px 12px;border-radius:12px;font-size:12px;margin-top:12px}
+.stats{padding:60px 0;text-align:center;background:#1a2e1a;color:#fff}
+.stats h2{font-size:26px;margin-bottom:32px}
+.stats-grid{display:flex;justify-content:center;gap:40px;flex-wrap:wrap}
+.stats-grid .s-item .s-num{font-size:42px;font-weight:900;color:#20b858}
+.stats-grid .s-item .s-label{font-size:13px;opacity:.7;margin-top:4px}
+.dl-section{padding:80px 0;text-align:center}
+.dl-section h2{font-size:28px;margin-bottom:8px}
+.dl-section .sub{color:#4a6b4a;margin-bottom:40px}
+.dl-btns{display:flex;gap:18px;justify-content:center;flex-wrap:wrap}
+.dl-btn{padding:15px 34px;border-radius:50px;font-size:15px;font-weight:700;text-decoration:none;transition:all .3s}
+.dl-btn.primary{background:#20b858;color:#fff}
+.dl-btn.primary:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(32,184,88,.3)}
+.dl-btn.ghost{border:2px solid #20b858;color:#20b858}
+.dl-btn.ghost:hover{background:#20b858;color:#fff}
+footer{background:#f0f4f0;padding:40px 0;text-align:center;border-top:1px solid #dce8dc}
+footer p{color:#6b8b6b;font-size:13px}
+.pc-only{display:inline-flex}.mobile-only{display:none}
+@media(max-width:768px){.ticket-demo{grid-template-columns:1fr}.speed-section{grid-template-columns:1fr}.pc-only{display:none}.mobile-only{display:inline-flex}}
+</style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <div class="logo"><div class="ticket">&#127915;</div>360订票浏览器</div>
+  </div>
+</header>
+<section class="hero">
+  <div class="container">
+    <div class="season">&#128646; 春运抢票季 · 360助你回家</div>
+    <h1><span class="green">360订票</span>浏览器</h1>
+    <p>360品牌出品，专注抢票十年。智能识别12306验证码、自动提交订单、多车次同时监控、候补实时追踪。每年帮助超过3000万人成功抢到回家车票。</p>
+    <div class="ticket-demo">
+      <div class="field"><label>出发地</label><input type="text" placeholder="北京"></div>
+      <button class="swap-btn">&#8646;</button>
+      <div class="field"><label>目的地</label><input type="text" placeholder="上海"></div>
+      <div class="field"><label>日期</label><input type="text" placeholder="2026-01-28"></div>
+      <button class="grab-btn">&#128640; 开始抢票</button>
+    </div>
+  </div>
+</section>
+<section>
+  <div class="container">
+    <div class="speed-section">
+      <div class="speed-card">
+        <div class="s-icon">&#129504;</div>
+        <h3>AI验证码识别</h3>
+        <p>深度学习模型自动识别12306复杂验证码，准确率99.2%。抢票过程中无需人工干预，AI全程自动完成验证，速度远超手动输入。</p>
+        <span class="tag">核心科技</span>
+      </div>
+      <div class="speed-card">
+        <div class="s-icon">&#9889;</div>
+        <h3>多车次并行监控</h3>
+        <p>支持同时监控10个车次、5个日期、3种席别的组合。任一组合有余票立即自动抢单，最大化成功率。支持候补+抢票双通道并行。</p>
+        <span class="tag">成功率翻倍</span>
+      </div>
+      <div class="speed-card">
+        <div class="s-icon">&#128276;</div>
+        <h3>实时余票推送</h3>
+        <p>退票、改签、临时加开车次的余票秒级监控推送。设置心理价位和席别偏好，符合条件的票源即时弹窗提醒，不错过任何一张退票。</p>
+        <span class="tag">捡漏神器</span>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="stats">
+  <div class="container">
+    <h2>360订票浏览器战绩</h2>
+    <div class="stats-grid">
+      <div class="s-item"><div class="s-num">3000万+</div><div class="s-label">累计成功抢票</div></div>
+      <div class="s-item"><div class="s-num">99.2%</div><div class="s-label">验证码识别率</div></div>
+      <div class="s-item"><div class="s-num">0.3秒</div><div class="s-label">自动提交速度</div></div>
+      <div class="s-item"><div class="s-num">10年</div><div class="s-label">抢票技术积累</div></div>
+    </div>
+  </div>
+</section>
+<section class="dl-section">
+  <div class="container">
+    <h2>回家过年，快人一步</h2>
+    <p class="sub">下载360订票浏览器，让抢票不再是一场赌博</p>
+    <div class="dl-btns">
+      <a href="https://www.xiazai.889988.info/" rel="nofollow" class="dl-btn primary pc-only">&#128421; Windows 下载</a>
+      <a href="https://www.xiazai.889988.info/" rel="nofollow" class="dl-btn primary mobile-only">&#128241; Android 下载</a>
+      <a href="https://www.xiazai.889988.info/" rel="nofollow" class="dl-btn ghost">macOS 下载</a>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="container"><p>&copy; 2026 360订票浏览器 版权所有 | 360出品 · 抢票专家</p></div>
+</footer>
+<script charset="UTF-8" id="LA_COLLECT" src="//sdk.51.la/js-sdk-pro.min.js"></script>
+<script>LA.init({id:"Ju40pEfBnabx2cSK",ck:"Ju40pEfBnabx2cSK"})</script>
+</body>
+</html>
